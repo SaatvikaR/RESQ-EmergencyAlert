@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#667eea">
+    <meta name="description" content="Emergency Alert - Send your location instantly">
+    
+    <title>Emergency Alert</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+<h1>🚨 Emergency Alert</h1>
+        <p class="subtitle">Send your location to emergency contact</p>
+        
+        <div class="input-group">
+            <label for="phone">Emergency Contact Number</label>
+            <input 
+                type="tel" 
+                id="phone" 
+                placeholder="+1234567890"
+                autocomplete="tel"
+            >
+        </div>
+        
+        <button id="helpBtn">SEND EMERGENCY ALERT</button>
+        
+        <div class="status-box">
+            <div id="status">Status: Ready</div>
+            <div id="loc"></div>
+        </div>
+        
+        <div class="info">
+            ℹ This will open your SMS app with your current location. Make sure to allow location access when prompted.
+        </div>
+    </div>
+
+    <!-- Main App Script -->
+    <script src="app.js"></script>
+</body>
+</html>
+
